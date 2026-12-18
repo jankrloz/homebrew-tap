@@ -1,7 +1,7 @@
 class Vanguard < Formula
   desc "Interactive vulnerability shield & package update orchestrator"
   homepage "https://jankrloz.github.io/vanguard/"
-  version "0.5.0"
+  version "0.6.0"
   license "MIT"
 
   depends_on "meta-package-manager"
@@ -10,11 +10,11 @@ class Vanguard < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/jankrloz/vanguard/releases/download/v0.5.0/vanguard_0.5.0_darwin_arm64.tar.gz"
-      sha256 "a3e3e485337b0428be01317a0c2a36562a77b54144568694c73720b58a539879"
+      url "https://github.com/jankrloz/vanguard/releases/download/v0.6.0/vanguard_0.6.0_darwin_arm64.tar.gz"
+      sha256 "6ac2266a264823336c39ba40cf1d8ee92d2048c2ccf6d431942dfcce4ed5ba28"
     else
-      url "https://github.com/jankrloz/vanguard/releases/download/v0.5.0/vanguard_0.5.0_darwin_amd64.tar.gz"
-      sha256 "507b254792c8f23b9c90596eb62bab203768affc8b6ee812fd26fb3ee7375f78"
+      url "https://github.com/jankrloz/vanguard/releases/download/v0.6.0/vanguard_0.6.0_darwin_amd64.tar.gz"
+      sha256 "410b5c65edb9d8a5c39c0cd3bc220f77ab998aae4133d39c7406f712369d2482"
     end
   end
 
