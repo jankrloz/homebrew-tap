@@ -1,8 +1,8 @@
 class HarnessControl < Formula
   desc "Unified AI coding harness control plane (CLI, TUI, daemon)"
   homepage "https://github.com/jankrloz/harness-control"
-  url "https://github.com/jankrloz/harness-control/archive/refs/tags/v0.4.0.tar.gz"
-  sha256 "a16aaa7a9af2109b41fd3e65dfb6c2c68e3675eb0d7f48e07a68f4b5a2c5215f"
+  url "https://github.com/jankrloz/harness-control/archive/refs/tags/v0.4.1.tar.gz"
+  sha256 "a6638827d7787377719d95c878fa923a42edaa1b9190a7e30abcf9c45c3827eb"
   license "MIT"
 
   depends_on "node@22"
